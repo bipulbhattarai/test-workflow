@@ -1,0 +1,55 @@
+[
+  {
+    "question": "Which of the following is NOT a recommended source for high-quality pathogen sequences?",
+    "type": "multiple_choice",
+    "answers": [
+      {
+        "answer": "GenBank",
+        "correct": false,
+        "feedback": "Incorrect. GenBank is a widely used source for pathogen sequences."
+      },
+      {
+        "answer": "EMBL",
+        "correct": false,
+        "feedback": "Incorrect. EMBL is another reputable source for pathogen sequences."
+      },
+      {
+        "answer": "DDBJ",
+        "correct": false,
+        "feedback": "Incorrect. DDBJ is a recognized source for pathogen sequences."
+      },
+      {
+        "answer": "Google Scholar",
+        "correct": true,
+        "feedback": "Correct. Google Scholar is not a source for pathogen sequences."
+      }
+    ]
+  },
+
+  {
+    "question": "Which command is used in this notebook to download the SARS-CoV-2 dataset?",
+    "type": "multiple_choice",
+    "answers": [
+      {
+        "answer": "!curl -O",
+        "correct": false,
+        "feedback": "Incorrect. The correct command is !wget -O."
+      },
+      {
+        "answer": "!wget -O",
+        "correct": true,
+        "feedback": "Correct. The !wget -O command is used for downloading the dataset."
+      },
+      {
+        "answer": "!git clone",
+        "correct": false,
+        "feedback": "Incorrect. This command is used to clone repositories."
+      },
+      {
+        "answer": "!ftp -O",
+        "correct": false,
+        "feedback": "Incorrect. The correct command is !wget -O."
+      }
+    ]
+  }
+]
